@@ -4,4 +4,4 @@ Welcome to Factorio Lab! This is a tool that can be used to calculate resource a
 
 In general, the user interface for this tool is heavily influenced by the design of the Kirk McDonald calculator, so users of that tool should feel at home in this tool.
 
-Still have questions about Factorio Lab? [Open an issue!](https://github.com/factoriolab/factorio-lab/issues)
+Still have questions about Factorio Lab, or having a problem? [Open an issue!](https://github.com/factoriolab/factorio-lab/issues)
