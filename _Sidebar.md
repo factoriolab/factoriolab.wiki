@@ -1,1 +1,5 @@
-* [Factorio Lab](Factorio Lab)
+- [Factorio Lab](https://github.com/factoriolab/factorio-lab/wiki)
+  - [Products](https://github.com/factoriolab/factorio-lab/wiki/Products)
+  - [Steps](https://github.com/factoriolab/factorio-lab/wiki/Steps)
+  - [Settings](https://github.com/factoriolab/factorio-lab/wiki/Settings)
+  - [Other Features](https://github.com/factoriolab/factorio-lab/wiki/Other-Features)
