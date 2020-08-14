@@ -1,4 +1,4 @@
-Steps show all the different items, recipes, and factories that are required to produce the products you've specified.
+The steps list shows all the different items, recipes, and factories that are required to produce the products you've specified.
 
 ## Change Steps
 
