@@ -1,0 +1,28 @@
+Steps show all the different items, recipes, and factories that are required to produce the products you've specified.
+
+## Change Steps
+
+Once the products list is set, the list of steps to produce these products will be listed below the products list, in table format. The columns included are # of Items, Belts, and Factories, then Modules and Beacons on those factories.
+
+Each step of the process is fully customizable.
+
+- In order to ignore a specific item's inputs, simply select the item icon, and it will be greyed out to indicate that inputs to that item are being ignored. To include it, simply click it again.
+- To change what belt to use to transport an item, select the belt icon, and choose a different belt. Note that this is not available for all items, such as fluids.
+- To change what factory to use, select the factory icon, and choose a different factory. Note that this is not available for all items, such as items that can only be produced by one factory.
+- To change what modules are used by the factories, either select the first module and your choice will be applied to all module slots, or choose other specific modules to swap out and use separate modules for each slot.
+- To change what beacons are used by the factories, select the module in the beacon column to choose a different beacon module, and increment the number field to change the number of modules in beacons. Note: This _does_ mean number modules in beacons, not number of beacons themselves.
+
+If specific steps are modified, an "undo" icon will be available for each modified row and column, that can be used to reset an entire row or column back to the defaults.
+
+## Other Step Features
+
+At the far right of each row is an arrow/link icon. This "drill-down" link can be used to open a new tab of Factorio Lab with only that row's items as products.
+
+To the left of most intermediate steps, there should be an down-arrow. Clicking on that arrow will expand additional information about that specific step.
+
+- The first group of information shows what inputs go into this step, and what percentage of those items go into this step. For example, for an electronic circuit step, perhaps this would show that 50% of your iron plates are going into electronic circuits.
+- The second group of information shows where the items in this step are going, and what percentage are going into each other step. For example, for the same electronic circuit step, this might show that 25% of your electronic circuits are going into advanced circuits.
+
+Steps are ordered by "depth," which is determined by how many levels that step is from the final products. For example in a steel production factory, steel would be depth "0", iron plates would be depth "1", and iron ore would be depth "3".
+
+For items that do not have a simple recipe, or items that have multiple possible recipes, note that the recipe/factory that appears in a step may not appear to match up with the item in that step. Once the tool reaches a point that it needs to calculate these steps, it does so in bulk, and the recipes and items may not match up in the results. If this case occurs, setting the factory, modules, and beacons options on that step will actually apply those settings to the recipe shown in that row, not the item shown in that row.
