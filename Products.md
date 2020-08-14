@@ -1,5 +1,3 @@
-# Products
-
 Products are the items you want your factory to produce.
 
 ## Change a Product
