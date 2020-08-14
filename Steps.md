@@ -14,7 +14,7 @@ Each step of the process is fully customizable.
 
 If specific steps are modified, an "undo" icon will be available for each modified row and column, that can be used to reset an entire row or column back to the defaults.
 
-## Other Step Features
+## Step Details
 
 At the far right of each row is an arrow/link icon. This "drill-down" link can be used to open a new tab of Factorio Lab with only that row's items as products.
 
@@ -22,6 +22,8 @@ To the left of most intermediate steps, there should be an down-arrow. Clicking 
 
 - The first group of information shows what inputs go into this step, and what percentage of those items go into this step. For example, for an electronic circuit step, perhaps this would show that 50% of your iron plates are going into electronic circuits.
 - The second group of information shows where the items in this step are going, and what percentage are going into each other step. For example, for the same electronic circuit step, this might show that 25% of your electronic circuits are going into advanced circuits.
+
+## Other Step Features
 
 Steps are ordered by "depth," which is determined by how many levels that step is from the final products. For example in a steel production factory, steel would be depth "0", iron plates would be depth "1", and iron ore would be depth "3".
 
