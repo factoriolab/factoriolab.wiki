@@ -2,7 +2,7 @@ Settings can be used to configure the version and mods of the game, as well as d
 
 ## Recipes
 
-### Base Recipe
+### Base Recipe Set
 
 By default, Factorio Lab uses the latest vanilla recipe set in Factorio. However, you can still use the last stable version of 0.16 or 0.17. In addition, Factorio Lab is intended to be expanded to support multiple "overhaul" mods as a base recipe set, such as Krastorio 2.
 
