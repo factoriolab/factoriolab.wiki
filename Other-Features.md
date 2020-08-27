@@ -18,7 +18,7 @@ Tooltips are available on most icons, and will show different information depend
 
 - Item - Name
 - Belt - Speed
-- Factory - Speed and # of Modules supported
+- Factory - Speed, # of modules supported, power consumption, and pollution
 - Module - Effects of the module
 - Recipe - Time, inputs, and outputs of the recipe
 
