@@ -1,8 +1,8 @@
 The steps list shows all the different items, recipes, and factories that are required to produce the products you've specified.
 
-## Change Steps
+Once the products list is set, the list of steps to produce these products will be listed below the products list, in table format. The columns included are # of Items, Belts, and Factories, Modules and Beacons on those factories, Power, Pollution, and Link to break out that step. These columns can be shown or hidden using the "eye" button to the left of the columns list.
 
-Once the products list is set, the list of steps to produce these products will be listed below the products list, in table format. The columns included are # of Items, Belts, and Factories, then Modules and Beacons on those factories.
+## Change Steps
 
 Each step of the process is fully customizable.
 
