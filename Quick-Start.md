@@ -1,0 +1,57 @@
+This quick start is intended to get new users familiar with the various features of Factorio Lab. 
+
+## Products
+1. Start [here](https://factoriolab.github.io), by default the calculator shows you the factories and wood required to produce 1 wooden chest per minute.
+1. Change the product to advanced circuit. Click on the wooden chest, then on the intermediate products tab, then on the red/advanced circuit icon. The list of steps below should update to show factories and raw resources required to produce 1 advanced circuit per minute.
+1. Change the '1' to '60', this updates steps to show requirements for 60 advanced circuits per minute.
+1. Click the '+' button, and click on the green/electric circuit icon, this adds 1 electronic circuit per minute to the list of outputs.
+1. In the electronic circuit row in the products list, click the 'Items' dropdown and choose 'Factories'. This will now show the requirements for 60 advanced circuits per minute and 1 extra factory producing electronic circuits.
+1. Click the '-' button in the electronic circuit row to remove that product.
+
+## Steps
+1. In the list of steps, click on the petroleum gas icon. This ignores all requirements to produce petroleum gas, and so you will no longer see any refineries or chemical plants in the list of steps. This can be useful to simulate products that are brought into a certain area of the factory already produced.
+1. Click on the belt in the advanced circuit row, and select the fast transport belt. The calculator now reflects that you are using fast transport belts for advanced circuits.
+1. Click on the assembling machine in the copper cable row, and select assembling machine 2. The calculator now reflects that you are using assembling machine 2 for production of copper cables.
+1. Click on the first module slot in the copper cable row, and select efficiency module 2. Note that this fills both slots with efficiency module 2, using the first slot will always fill all slots with the selected module type. 
+1. Click on the second module slot in the copper cable row, and select speed module 2. The first slot will now have efficiency module 2 and the second slot will have speed module 2.
+1. Again in the copper cable row, Click on the module icon in the beacon column and select speed module 1. In the numeric input field, enter 8. This will calculate number of factories required with the assumption that each factory will have 8 speed module 1 effects due to beacons. Note that this is not the same as 8 beacons, and would typically represent 4 beacons with 2 modules each.
+1. Note that power and pollution for each step are calculated. However, this does not include any power consumption from inserters, roboports, or even beacons themselves, and this also does not include pollution from power generation.
+1. Click on the eye icon in the upper left of the steps table, and uncheck the power and pollution columns. This will remove those columns from the steps list (as well as the totals row along the bottom). Note that other columns can also be removed using this menu, or added back. The list of columns is saved to your browser, and will be set to the same list the next time you visit Factorio Lab in your current browser.
+1. Click on the link icon in the far right of the copper cable row. This opens a new tab with the number of copper cables in that step as the desired output product. This can be used to drill down into a large list of steps to break out modules of your factory.
+1. Click on the 'undo' button on the right hand side of the copper cable row. This will reset the entire copper cable row to the defaults defined in the settings.
+1. Click on the 'undo' button next to the Items column header. This will un-ignore the petroleum gas step and any other steps that had been ignored. Other columns can also be reset to defaults using the 'undo' button in the column header.
+1. Click on the 'expand' button in the far left of the copper cable row. This breaks down inputs to copper cable and also shows where copper cable is going in your factory. This should show that 100% of your copper plates are going into production of copper cables, and some of your copper cables are going into production of advanced circuits while the rest is going into production of electronic circuits. This can be used in a similar way to the breakout link in the far right, to help break the factory into smaller production modules.
+
+## Settings
+1. Open the settings menu, either using the 'gear' icon in the upper left, or the 'Settings' item in the navigation bar just under the header.
+1. In large browsers, the settings menu will stay open until it is manually closed by clicking one of those two buttons again. In smaller browsers, it will cover the steps list, and will close itself when clicked away.
+1. Click on the 'Recipe Set' dropdown, and select '0.16.51'. This will show the steps required to build the same number of advanced circuits in the 0.16.51 version of Factorio, where recipes are somewhat different. Open the menu and select '1.0.0' to switch back to the release version of the game.
+1. Click on the 'X Mod Set Enabled' button, and uncheck 'Infinite Research'. This can be used to enable/disable small mods that apply to multiple base recipe sets. Unchecking Infinite Research will not load load the json for that mod set if the link is shared, and removes that tab from the products menu.
+1. Click on the 'X Recipes Disabled" button, and check 'Basic oil processing'. This will allow the calculator to use basic oil processing if it is the best option. For example, in the early game, it may be helpful to disable 'Advanced oil processing', 'Coal liquefaction', and other cracking recipes, and only allow 'Basic oil processing' to see what a factory looks like before cracking is available.
+1. Check the 'Expensive' checkbox. You should see numbers of inputs to your advanced circuits go up, reflecting the expensive option recipes in the game.
+1. In Display Rate, select '#/sec'. This will display the numbers in the steps table in terms of units per second instead of units per minute.
+1. In the Precision section, click the '1/3' option in the first row, input '3' in the second row, and input '0' in the third row. This adjusts the precision on the Items, Belts, and Factories columns respectively. The '1/3' option displays the number of items in real fractional numbers. The '3' means that the number of belts will be precise to three digits, rounded up. The '0' means that the number of factories will be rounded up to the nearest integer, or 0 decimal places.
+1. Click on the assembling machine in the factory section. This allows you to define preferred factories, usually your preferred assembling machine and furnace. Click on the furnace in the preferred list, and then click on the steel furnace in the not preferred list. The list of steps should now use steel furnaces wherever possible. Note that if this list is completely empty, the calculator will simply pick the first allowed factory from the list for each recipe.
+1. Click on the belt in the factory section, and select the fast transport belt. This will adjust all steps to use the fast transport belt.
+1. Click on the fuel in the factory section, and select rocket fuel. The calculator will now assume rocket fuel is used as fuel, typically in furnaces. You should see additional rocket fuel in the list of steps from the steel furnaces in use.
+1. In the input next to the pipe, enter 100. While this may not demonstrate much change, you should see the number of pipes required in the petroleum step increase. This field represents the amount of fluid that can be transferred via pipes per second. Refer to the wiki to get precise numbers, which depend on the number of pipes between pumps. The default, 1500, represents 7 pipes between pumps.
+1. In the modules section, click on the first module. This opens a similar 'preferences' dialog for modules used in factories. In general, this is used to specify a production module first, and a speed module second. Click to remove all options from the preferred list, and click productivity module 2, then speed module 2. You should see steps using productivity module 2 where allowed, and speed module 2 in other steps.
+1. Click on the module next to the beacon icon, and select efficiency module 2. The steps will now show that you are using efficiency module 2 in all beacons.
+1. Enter '24' in the input field next to the beacon module icon. This will now calculate pollution and power requirements with effectively 12 beacons with 2 efficiency module 2 modules in each beacon (24 total modules affecting each factory).
+1. Click on the mining drill button in the modules section. This enables default modules and beacons on drills and other mining factories. This is usually disabled by default since modules and beacons are usually different in mining outposts than they are in the rest of the factory.
+1. In the bonuses section, enter '200' in the input next to the mining drill. This should reflect fewer mining drills required due to increased mining productivity. Note that this value should represent the actual numeric bonus, not the level of the research itself.
+1. In the research speed dropdown, select 'Research Speed 3'. This only affects number of labs required and so will not change the current list of steps, but can be useful when using the infinite research products.
+1. In the theme dropdown, pick the theme of your choice, currently either Light or Dark. This setting is saved to your browser, and will be used the next time you open Factorio Lab in your current browser. 
+
+## Hierarchy
+
+1. Select the 'Hierarchy' option in the navigation menu, under the header. This view displays your factory requirements in a 'sunburst' view. A list of steps is shown under the sunburst, but only reflects the requirements directly for the current root node, by default your final products.
+1. Click on one of the 'Copper cable' arcs in the diagram. The sunburst will zoom in on this section, showing the requirements to build these copper cables. The list of steps will be updated in the bottom as well. Note that this only shows the number of copper cables required for either electronic circuits or advanced circuits, not both. The current path is shown as a list of breadcrumbs along the top.
+1. To go up a level in the hierarchy, click the center of the sunburst.
+1. To go directly back to the root, click the current root node.
+
+## Other features
+
+1. Click on the menu in the far right of the header. This includes a few links related to the project.
+1. Click on the button 'Hide the header'. This will hide the entire header, and save this setting to the browser. The next time you visit Factorio Lab, the application will automatically hide the header. To show the header again (and save this state to the browser again), click on the down arrow in the upper right corner of the page.
+1. Note that there should be a large string in the URL. This URL contains all the settings and modifications made to Factorio Lab, with the exception of the theme and the list of columns. If you share this link, Factorio Lab will load all the settings and products you've configured. This can be used as a way to save bookmarks, or to share calculator results with others.
