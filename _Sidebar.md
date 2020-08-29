@@ -1,5 +1,5 @@
 - [Home](https://github.com/factoriolab/factorio-lab/wiki)
-- [Quick Start](https://github.com/factoriolab/factorio-lab/QuickStart)
+- [Quick Start](https://github.com/factoriolab/factorio-lab/Quick-Start)
 - [Products](https://github.com/factoriolab/factorio-lab/wiki/Products)
 - [Steps](https://github.com/factoriolab/factorio-lab/wiki/Steps)
 - [Settings](https://github.com/factoriolab/factorio-lab/wiki/Settings)
