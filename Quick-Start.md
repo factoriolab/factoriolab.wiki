@@ -1,4 +1,4 @@
-This quick start is intended to get new users familiar with the various features of Factorio Lab. 
+This quick start is intended to get new users familiar with all the various features of Factorio Lab.
 
 ## Products
 1. Start [here](https://factoriolab.github.io), by default the calculator shows you the factories and wood required to produce 1 wooden chest per minute.
