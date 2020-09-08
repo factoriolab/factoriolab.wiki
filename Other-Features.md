@@ -17,6 +17,7 @@ Above the sunburst diagram, there is also a list of breadcrumbs that can be used
 Tooltips are available on most icons, and will show different information depending on context.
 
 - Item - Name
+- Beacon - Effectivity, # of modules supported, range, and power consumption
 - Belt - Speed
 - Factory - Speed, # of modules supported, power consumption, and pollution
 - Module - Effects of the module
