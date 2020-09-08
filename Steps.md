@@ -1,6 +1,6 @@
 The steps list shows all the different items, recipes, and factories that are required to produce the products you've specified.
 
-Once the products list is set, the list of steps to produce these products will be listed below the products list, in table format. The columns included are # of Items, Belts, and Factories, Modules and Beacons on those factories, Power, Pollution, and Link to break out that step. These columns can be shown or hidden using the "eye" button to the left of the columns list.
+Once the products list is set, the list of steps to produce these products will be listed below the products list, in table format. The columns included are # of Items, Belts, and Factories, and Beacons on those factories, Power, Pollution, and Link to break out that step. These columns can be shown or hidden using the "eye" button to the left of the columns list.
 
 ## Change Steps
 
@@ -10,7 +10,7 @@ Each step of the process is fully customizable.
 - To change what belt to use to transport an item, select the belt icon, and choose a different belt. Note that this is not available for all items, such as fluids.
 - To change what factory to use, select the factory icon, and choose a different factory. Note that this is not available for all items, such as items that can only be produced by one factory.
 - To change what modules are used by the factories, either select the first module and your choice will be applied to all module slots, or choose other specific modules to swap out and use separate modules for each slot.
-- To change what beacons are used by the factories, select the module in the beacon column to choose a different beacon module, and increment the number field to change the number of modules in beacons. Note: This _does_ mean number modules in beacons, not number of beacons themselves.
+- To change what beacons are used by the factories, use the input field to select a number of beacons (if they are allowed for the type of factory in use), select modules to use inside the beacons, and if there are multiple types of beacons available, you can also pick the beacon to use by clicking on the beacon icon. 
 
 If specific steps are modified, an "undo" icon will be available for each modified row and column, that can be used to reset an entire row or column back to the defaults.
 
