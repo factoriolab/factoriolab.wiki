@@ -1,6 +1,6 @@
 The steps list shows all the different items, recipes, and factories that are required to produce the products you've specified.
 
-Once the products list is set, the list of steps to produce these products will be listed below the products list, in table format. The columns included are # of Items, Belts, and Factories, and Beacons on those factories, Power, Pollution, and Link to break out that step. These columns can be shown or hidden using the "eye" button to the left of the columns list.
+Once the products list is set, the list of steps to produce these products will be listed below the products list, in table format. The columns included are # of Items, Belts, Wagons, and Factories, and Beacons on those factories, Power, Pollution, and Link to break out that step. These columns can be shown or hidden using the "eye" button to the left of the columns list.
 
 ## Change Steps
 
@@ -24,6 +24,8 @@ To the left of most intermediate steps, there should be an down-arrow. Clicking 
 - The second group of information shows where the items in this step are going, and what percentage are going into each other step. For example, for the same electronic circuit step, this might show that 25% of your electronic circuits are going into advanced circuits.
 
 ## Other Step Features
+
+The "download" icon in the upper right of the steps table can be used to download the current steps list as a CSV file. The list of columns in the file are limited to the columns that are currently visible in the steps table.
 
 Steps are ordered by "depth," which is determined by how many levels that step is from the final products. For example in a steel production factory, steel would be depth "0", iron plates would be depth "1", and iron ore would be depth "3".
 
