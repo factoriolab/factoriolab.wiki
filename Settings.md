@@ -1,18 +1,28 @@
 Settings can be used to configure the version and mods of the game, as well as defaults and bonuses used by the calculator. The settings menu can be opened by either the iron gear wheel in the upper left corner, or the "Settings" menu item in the navigation bar.
 
-The 'trash' icon in the upper right corner of the settings menu can be used to reset the settings to defaults, and also clears any settings that have been saved to the current browser's local storage.
+The 'trash' icon in the upper right corner of the settings menu can be used to effectively 'factory reset' the calculator, resetting all settings to defaults and clearing all data from the browser's local storage.
+
+## Saved States
+
+Saving states is an easy way to manage multiple separate factories or subfactories. If you've used bookmarks in the past for this purpose, this is intended to be easier to use. 
+
+When you have a factory you want to save in the calculator, click on the 'pencil'. Give this factory state a name, and click the save button. Repeat as many times as necessary for different factories. At any time, select a saved item from this dropdown. The calculator should load all the saved settings as if you've loaded the url itself. The 'trash' button next to the dropdown allows you to delete old saved states, and it's also possible to save over an old saved state simply by clicking the save icon again. 
+
+## Preset
+
+This dropdown contains a few typical sets of settings that can be used to quickly get started. The default, 'Minimum', uses basic machines and no modules, while 'Modules' uses upgraded factory components and modules but no beacons. '8 Beacons' and '12 Beacons' simply add their respective number of beacons, filled with speed module 3.
 
 ## Recipes
 
 ### Base Recipe Set
 
-By default, Factorio Lab uses the latest vanilla recipe set in Factorio. However, you can still use the last stable version of 0.16 or 0.17. In addition, Factorio Lab is intended to be expanded to support multiple "overhaul" mods as a base recipe set, such as Krastorio 2.
+By default, Factorio Lab uses the latest vanilla recipe set in Factorio. However, you can still use the last stable version of 0.16 or 0.17. In addition, Factorio Lab supports some "overhaul" mods as a base recipe set, such as Krastorio 2 and Pyanodons.
 
 ### Mod Recipe Sets
 
-Smaller mods can be added via as well, via checked list. While not technically a mod, the original built in "mod" to Factorio Lab adds direct support to add infinite research technologies as a product, which allows you to see the number of labs you need to consume that science in addition to the requirements of the rest of the factory.
+Smaller mods can be added as well, via checked list. While not technically a mod, the original built in "mod" to Factorio Lab adds direct support to add infinite research technologies as a product, which allows you to see the number of labs you need to consume that science in addition to the requirements of the rest of the factory.
 
-### Disable Recipes
+### Disabled Recipes
 
 Complex recipes can be enabled or disabled in this section. The most common use case for this is to select a specific oil recipe to use; basic, advanced, or coal liquefaction. However, especially with mods, it is important to manage which recipes are in use in your factory.
 
@@ -82,6 +92,18 @@ This input field allows specifying the current mining productivity bonus, which 
 
 This selection field allows specifying the current research speed bonus, which is incremented by the research speed technologies in game. In vanilla Factorio, the highest level available is Research Speed 6.
 
-## Theme
+## User Preferences
 
-Use this selection to change from Dark Mode to Light Mode. Note that this setting is persisted to Local Storage, and will be used the next time you visit Factorio Lab. This setting is not included in the URL, so if you share a link to Factorio Lab, it will not affect the theme for anyone who uses that link.
+These settings are saved to the browser's local storage, and are not included in any shared links.
+
+### Sort Steps
+
+The default sort method for steps in both Factorio Lab and the Kirk McDonald calculator is depth first, which generally places steps close to the steps they feed into. The original sorting method for Factorio Lab, 'Breadth First' can also be selected. This method sorts by the distance from the final products, for example grouping all science products together when the final product is an infinite research.
+
+### Flow Link Value
+
+This setting only affects the links of the Sankey diagram in the Flow tab. There are many different options to weight these connections, that may be useful for different situations. 
+
+### Theme
+
+Use this selection to change from the default Dark Mode to Light Mode.
