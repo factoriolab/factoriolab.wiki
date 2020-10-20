@@ -92,6 +92,14 @@ This input field allows specifying the current mining productivity bonus, which 
 
 This selection field allows specifying the current research speed bonus, which is incremented by the research speed technologies in game. In vanilla Factorio, the highest level available is Research Speed 6.
 
+### Inserter Capacity Bonus
+
+This selection field allows specifying the current inserter capacity bonus. This only affects the Factory tab of the step details, where inserter counts per factory are calculated. Not all levels are available in this calculator, since the Factorio wiki only contains experimental data for capacity bonus 0 (min), 2, and 7 (max).
+
+## Inserter Target
+
+This selection field allows specifying the source and destination type for inserters. This only affects the Factory tab of the step details, where inserter counts per factory are calculated. If you are using requester chests, this should be set to "Chest." Note that this will not honor the specific belt chosen for each item type, since there is no experimental data available for modded belt types that might be in use.
+
 ## User Preferences
 
 These settings are saved to the browser's local storage, and are not included in any shared links.
