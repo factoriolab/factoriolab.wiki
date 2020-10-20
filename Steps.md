@@ -22,7 +22,8 @@ To the left of most intermediate steps, there should be an down-arrow. Clicking 
 
 - Inputs: This tab shows the inputs to the recipe represented in this step, for example the total amount of copper cable and iron going into the electronic circuit recipe
 - Outputs: This tab shows where the outputs of this recipe are going, for example this might show that some electronic circuits are going towards advanced circuits and some are going towards processing units
-- Factory: This tab gives a representation of a single factory running this recipe. This includes each input ingredient and the outputs. For each input and output, this includes the amount of the given item, the number of belts required, and the number (and type) of inserters required for each factory. Inserter numbers, as noted, are based on experimental 0.18 data from the Factorio wiki. 
+- Factory: This tab gives a representation of a single factory running this recipe. This includes each input ingredient and the outputs. For each input and output, this includes the amount of the given item, the number of belts required, and the number (and type) of inserters required for each factory. Inserter numbers, as noted, are based on experimental 0.18 data from the Factorio wiki.
+- Recipes: For steps where the item has multiple different potential recipes, this tab shows what those recipes are, and these recipes can be enabled/disabled directly in this tab. Note that the full list of complex recipes can be enabled/disabled via the settings menu, but this can be a useful way to enable recipes directly for a specific item.
 
 ## CSV
 
