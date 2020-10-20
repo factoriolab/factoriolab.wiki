@@ -18,10 +18,11 @@ If specific steps are modified, an "undo" icon will be available for each modifi
 
 At the far right of each row is an arrow/link icon. This "drill-down" link can be used to open a new tab of Factorio Lab with only that row's items as products.
 
-To the left of most intermediate steps, there should be an down-arrow. Clicking on that arrow will expand additional information about that specific step.
+To the left of most intermediate steps, there should be an down-arrow. Clicking on that arrow will expand additional information about that specific step. This may include multiple different tabs:
 
-- The first group of information shows what inputs go into this step, and what percentage of those items go into this step. For example, for an electronic circuit step, perhaps this would show that 50% of your iron plates are going into electronic circuits.
-- The second group of information shows where the items in this step are going, and what percentage are going into each other step. For example, for the same electronic circuit step, this might show that 25% of your electronic circuits are going into advanced circuits.
+- Inputs: This tab shows the inputs to the recipe represented in this step, for example the total amount of copper cable and iron going into the electronic circuit recipe
+- Outputs: This tab shows where the outputs of this recipe are going, for example this might show that some electronic circuits are going towards advanced circuits and some are going towards processing units
+- Factory: This tab gives a representation of a single factory running this recipe. This includes each input ingredient and the outputs. For each input and output, this includes the amount of the given item, the number of belts required, and the number (and type) of inserters required for each factory. Inserter numbers, as noted, are based on experimental 0.18 data from the Factorio wiki. 
 
 ## CSV
 
