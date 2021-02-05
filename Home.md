@@ -2,4 +2,4 @@ Welcome to FactorioLab! This is a tool that can be used to calculate resource an
 
 In general, the user interface for this tool is heavily influenced by the design of the [Kirk McDonald calculator](https://kirkmcdonald.github.io), so users of that tool should feel at home using this tool.
 
-Still have questions about FactorioLab, or having a problem? [Open an issue](https://github.com/factoriolab/factorio-lab/issues), or message me on Discord @ilbJanissary!
+Still have questions about FactorioLab, or having a problem? [Open an issue](https://github.com/factoriolab/factorio-lab/issues), or message me on [Discord](https://discord.gg/N4FKV687x2) @ilbJanissary!
