@@ -2,7 +2,7 @@ Products are the items you want your factory to produce.
 
 ## Change a Product
 
-Factorio Lab will start with a default product for your factory, usually 1 wooden chest per minute. There are a few ways you can customize a single product.
+FactorioLab will start with a default product for your factory, usually 1 wooden chest per minute. There are a few ways you can customize a single product.
 
 1. To change which product you want to produce, click on the product icon, which should be next to the "-" button. This should open a menu similar to the in-game menu that can be used to select which item you want to produce. Note that some items do not have a direct recipe, and those may be listed under an "Other" or "Unsorted" category that is not found in game.
 1. To change how much of the product you want to produce, enter a new number in the field next to the product icon. For example, in order to specify 60 items per minute, simply enter 60 in this field.
