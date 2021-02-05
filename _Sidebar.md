@@ -1,5 +1,6 @@
 - [Home](https://github.com/factoriolab/factorio-lab/wiki)
 - [Products](https://github.com/factoriolab/factorio-lab/wiki/Products)
 - [List](https://github.com/factoriolab/factorio-lab/wiki/List)
+- [Flow](https://github.com/factoriolab/factorio-lab/wiki/Flow)
 - [Settings](https://github.com/factoriolab/factorio-lab/wiki/Settings)
 - [Other Features](https://github.com/factoriolab/factorio-lab/wiki/Other-Features)
