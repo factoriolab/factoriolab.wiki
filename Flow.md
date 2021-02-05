@@ -1,5 +1,5 @@
-## Flow
-
 The flow view gives a graphical visualization into the flow of your factory. This view uses a Sankey diagram to illustrate connections between the steps in your factory. On the left hand side are the raw ingredients coming into your factory, and on the right hand side are the end products.
+
+The "Link value" dropdown can be used to specify how links between nodes should be sized. By default this is in terms of the total number of items, but can also be represented as a percentage, number of belts wagons or factories, or set to 'None' to make all links equal size. The text for each link will be adjusted based on what option is selected in this menu. 
 
 Below the diagram there is a similar list view that will display a single expanded step at a time for a node that is clicked/selected in the diagram.
