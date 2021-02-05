@@ -1,5 +1,5 @@
 - [Home](https://github.com/factoriolab/factorio-lab/wiki)
 - [Products](https://github.com/factoriolab/factorio-lab/wiki/Products)
-- [Steps](https://github.com/factoriolab/factorio-lab/wiki/Steps)
+- [List](https://github.com/factoriolab/factorio-lab/wiki/List)
 - [Settings](https://github.com/factoriolab/factorio-lab/wiki/Settings)
 - [Other Features](https://github.com/factoriolab/factorio-lab/wiki/Other-Features)
