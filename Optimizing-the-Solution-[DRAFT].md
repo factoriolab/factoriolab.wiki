@@ -35,7 +35,7 @@ Up to a certain point, these equations are relatively simple to solve. Many item
 
 ## Recipe matrices
 
-The canonical problem in Factorio is advanced oil processing and cracking, and will be used as the primary example of finding a solution. This problem involves at least five recipes and five items. The recipes are:
+The canonical problem in Factorio is advanced oil processing and cracking, and will be used as the primary example of finding a solution. This problem usually involves at least five recipes and five items. The recipes are:
 
 **Crude oil (raw resource)**  
 Crude oil production speed varies based on the resource on the map, but can be treated in a simplified form.  
