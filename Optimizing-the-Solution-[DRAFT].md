@@ -37,21 +37,33 @@ Up to a certain point, these equations are relatively simple to solve. Many item
 
 The canonical problem in Factorio is advanced oil processing and cracking, and will be used as the primary example of finding a solution. This problem usually involves at least five recipes and five items. The recipes are:
 
-**Crude oil (raw resource)**  
+![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) **Crude oil (raw resource)**  
 Crude oil production speed varies based on the resource on the map, but can be treated in a simplified form.  
 ![Time](https://wiki.factorio.com/images/Time.png) (1 second) → ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) (10 crude oil)
 
-**Water (raw resource)**  
+![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) **Water (raw resource)**  
 ![Time](https://wiki.factorio.com/images/Time.png) (1 second) → ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (1200 water)
 
-**Advanced oil processing**  
+![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) **Advanced oil processing**  
 ![Time](https://wiki.factorio.com/images/Time.png) (5 seconds) + ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) (100 crude oil) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (50 water) → ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (25 heavy oil) + ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (45 light oil) + ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (55 petroleum gas)
 
-**Heavy oil cracking**  
+![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) **Heavy oil cracking**  
 ![Time](https://wiki.factorio.com/images/Time.png) (2 seconds) + ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (40 heavy oil) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (40 water) → ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (30 light oil)
 
-**Light oil cracking**  
+![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) **Light oil cracking**  
 ![Time](https://wiki.factorio.com/images/Time.png) (2 seconds) + ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (30 light oil) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (30 water) → ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (20 petroleum gas)
 
 Note that other recipes may also be involved, such as basic oil processing and coal liquefaction, but these will be ignored at this time.
 
+These recipes can be organized into a matrix. This matrix should have columns for recipes, and rows for items. This creates a different set of equations, one equation for each item. For example, for crude oil:  
+10 * ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) - 100 * ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) = # output ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png)
+
+The full matrix looks like:
+
+| | ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) | ![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) |
+| -- | -- | -- | -- | -- | -- |
+| ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 10 | 0 | -100 | 0 | 0 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1200 | -50 | -40 | -30 |
+| ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 25 | -40 | 0 |
+| ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 45 | 30 | -30 |
+| ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 55 | 0 | 20 |
