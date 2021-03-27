@@ -62,8 +62,8 @@ The full matrix looks like:
 
 | | ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) | ![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) |
 | -- | -- | -- | -- | -- | -- |
-| ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 10 | 0 | -100 | 0 | 0 |
-| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1200 | -50 | -40 | -30 |
-| ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 25 | -40 | 0 |
-| ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 45 | 30 | -30 |
-| ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 55 | 0 | 20 |
+| ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 10 | 0 | -20 | 0 | 0 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1200 | -10 | -40 | -30 |
+| ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 5 | -40 | 0 |
+| ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 9 | 30 | -30 |
+| ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 11 | 0 | 20 |
