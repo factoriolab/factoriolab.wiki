@@ -55,10 +55,27 @@ Crude oil production speed varies based on the resource on the map, but can be t
 
 Note that other recipes may also be involved, such as basic oil processing and coal liquefaction, but these will be ignored at this time.
 
-These recipes can be organized into a matrix. This matrix should have columns for recipes, and rows for items. This creates a different set of equations, one equation for each item. For example, for crude oil:  
-10 * ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) - 100 * ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) = # output ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png)
+Dividing these recipes by their recipe time yields an equation based on rates, which is the form the calculator needs to calculate production requirements.
 
-Dividing the recipes by their recipe time, the full matrix looks like:
+![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) **Crude oil (raw resource)**  
+![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) (10 crude oil/second)
+
+![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) **Water (raw resource)**  
+![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (1200 water/second) 
+
+![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) **Advanced oil processing**  
+![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) (20 crude oil/second) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (10 water/second) → ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (5 heavy oil/second) + ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (9 light oil/second) + ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (11 petroleum gas/second)
+
+![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) **Heavy oil cracking**  
+![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (20 heavy oil/second) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (20 water/second) → ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (15 light oil/second)  
+
+![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) **Light oil cracking**  
+![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (15 light oil/second) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (15 water/second) → ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (10 petroleum gas/second)
+
+These recipes can be organized into a matrix. This matrix should have columns for recipes, and rows for items. This creates a different set of equations, one equation for each item. For example, for crude oil:  
+10 * ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) - 20 * ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) = # output ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png)
+
+Dividing the item amounts by their recipe time, the full matrix looks like:
 
 | | ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) | ![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) |
 | -- | -- | -- | -- | -- | -- |
@@ -67,3 +84,93 @@ Dividing the recipes by their recipe time, the full matrix looks like:
 | ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 5 | -20 | 0 |
 | ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 9 | 15 | -15 |
 | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 11 | 0 | 10 |
+
+Now, the thing missing from this matrix is what we want to actually produce from our factory. To account for that, we can add a column to represent the final outputs. As an example, let's say that we want to produce ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (5 heavy oil/second) and ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (100 petroleum gas/second). In order to represent this idea in the matrix, we need to make these values negative, because we're indicating that we're taking that amount out of the system.
+
+| | ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) | ![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Out |
+| -- | -- | -- | -- | -- | -- | -- |
+| ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 10 | 0 | -20 | 0 | 0 | 0 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1200 | -10 | -20 | -15 | 0 |
+| ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 5 | -20 | 0 | -5 |
+| ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 9 | 15 | -15 | 0 |
+| ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 11 | 0 | 10 | -100 |
+
+## Linear Programming
+
+A matrix of this nature is called a linear program in mathematics, and can be solved using linear programming techniques. The most common method for solving a linear program is the [Simplex algorithm](https://en.wikipedia.org/wiki/Simplex_algorithm), and it is the method used by both FactorioLab and the [Kirk McDonald Factorio Calculator](https://kirkmcdonald.github.io). Since there are multiple possible solutions to this linear program, the Simplex algorithm takes the approach of maximizing an objective function, which is essentially another row in the matrix.
+
+While we do not necessarily have anything we want to maximize in our linear program, we do want to minimize the amount of resources and factories required to produce our output items. So, instead of adding an objective we want to maximize, we can first add a "Cost" function to our linear program so that we can describe how we want to minimize the number of resources and factories in our solution. 
+
+The cost function can be rather abstract and arbitrary, as there is no specific cost of resources and factories in games like Factorio and Dyson Sphere Program. Instead, we have to rely on intuition of what is most difficult to obtain and set up in a factory. In FactorioLab, this comes down to a few specific variables that define the cost function:
+
+- A single factory running a recipe costs **1**.
+- One unit of water costs **100**, since water is generally cheap to obtain (note, this only applies to Factorio).
+- One unit of any 'mined' resource costs **10,000**. In Factorio, this applies to coal, uranium ore, stone, iron ore, and copper ore. Generally, these are the resources we want to minimize.
+- One unit of any 'manually collected' resource costs **100,000**. In Factorio, this applies to wood, for example. While wood is generally not part of any important recipes in vanilla Factorio, we want to minimize any use of resources we cannot collect automatically. 
+
+We can represent this cost function as an additional row in our matrix. In order to accurately account for the cost of mined resources, we will simplify those recipes so that the cost is based on the number of items, rather than the number of factories mining the resource. Thus the ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) (pumpjack) and ![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) (offshore pump) recipes are simplified into a recipe that has higher cost and only produces 1 item per second. Once we calculate an amount of ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) (crude oil) and ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (water) for the solution, it is trivial to convert this production number back into a number of factories.
+
+| | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Out |
+| -- | -- | -- | -- | -- | -- | -- |
+| ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 1 | 0 | -20 | 0 | 0 | 0 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1 | -10 | -20 | -15 | 0 |
+| ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 5 | -20 | 0 | -5 |
+| ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 9 | 15 | -15 | 0 |
+| ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 11 | 0 | 10 | -100 |
+| Cost | 10000 | 100 | 1 | 1 | 1 | 0 | 
+
+## Dual Minimization Problem
+
+Now, the issue with this linear program is that we want to minimize the cost of our solution, while the Simplex algorithm is designed to maximize an objective. Fortunately, there is a simple way to convert a minimization problem into a maximization problem that can be solved using the Simplex algorithm. This is known as the "dual problem." To solve a minimization problem using the Simplex algorithm, you must convert the problem into its dual maximization problem, and then solve that problem instead. The maximization of the dual problem is the same as the minimization of the original solution, so we can then use this as our solution. 
+
+The dual problem is simply a transpose of the original problem, swapping the rows and columns. This results in:
+| | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | Cost |
+| -- | -- | -- | -- | -- | -- | -- |
+| ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 1 | 0 | 0 | 0 | 0 | 10000 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1 | 0 | 0 | 0 | 100 |
+| ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | -20 | -10 | 5 | 9 | 11 | 1 |
+| ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | 0 | -20 | -20 | 15 | 0 | 1 |
+| ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | 0 | -15 | 0 | -10 | 10 | 1 |
+| Out | 0 | 0 | -5 | 0 | -100 | 0 | 
+
+In order to handle potential surplus values, linear programming generally adds 'surplus' or 'slack' variables to the program. For instance, for a factory to produce only ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (heavy oil), there is no solution that does not involve some surplus amount of ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (light oil) and ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (petroleum gas). These are represented by additional columns in the matrix where each column has a '1' value in the row matching its item.
+
+| | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | +![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | +![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | +![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | +![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | Cost |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 10000 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 100 |
+| ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | -20 | -10 | 5 | 9 | 11 | 0 | 0 | 1 | 0 | 0 | 1 |
+| ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | 0 | -20 | -20 | 15 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
+| ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | 0 | -15 | 0 | -10 | 10 | 0 | 0 | 0 | 0 | 1 | 1 |
+| Out | 0 | 0 | -5 | 0 | -100 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Now, we finally have a canonical matrix that can be solved using the Simplex algorithm.
+
+## Solving with Simplex
+
+The end goal of the Simplex algorithm is to arrive at a matrix where the objective function (in this case, the last row of the algorithm) contains no negative numbers. In our initial matrix, note that we have two columns with negative values, representing the two items we want to produce. In order to reach our solution, we simply need to apply 'pivot' operations until our objective row no longer has any negative values.
+
+A 'pivot' operation involves four steps.
+
+1. Choose a column to pivot. This must be a negative column, and is usually chosen as the largest negative number. In our matrix, this would be the ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (petroleum gas) column.
+1. Choose a row to pivot. Check each row where the chosen column has a nonzero value, and calculate the ratio of the cost column in that row to the value of the chosen column in that row. The pivot row is the row with the lowest ratio. In our matrix, we can check each row:
+   1. ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png): ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) column is 0, ignore this row.
+   1. ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png): ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) column is 0, ignore this row.
+   1. ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png): ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) column is 11, cost column is 1, so the ratio is 1/11.
+   1. ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png): ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) column is 0, ignore this row.
+   1. ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png): ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) column is 10, cost column is 1, so the ratio is 1/10. 
+   1. The lowest ratio is the ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) row at 1/11, so we will pivot this row.
+1. Divide the pivot row by the reciprocal of the pivot element. In our pivot row, this yields -20/11, -10/11, 5/11, 9/11, 1, 0, 0, 1/11, 0, 0, 1/11
+1. Add multiples of the pivot row to other rows to change the pivot column to 0. The final result is:
+
+| 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 10000 |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 100 |
+| -1 9/11 | -10/11 | 5/11 | 9/11 | 1 | 0 | 0 | 1/11 | 0 | 0 | 1/11 |
+| 0 | -20 | -20 | 15 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
+| 18 2/11 | -5 10/11 | -4 6/11 | -18 2/11 | 0 | 0 | 0 | -10/11 | 0 | 1 | 1/11 |
+| -181 9/11 | -90 10/11 | 40 5/11 | 81 9/11 | 0 | 0 | 0 | 9 1/11 | 0 | 0 | 9 1/11 |
+
+Now, let's continue with the next pivot. 
+Column 1 (-181 9/11), Row 3 (Ratio -1/20)
+ 
