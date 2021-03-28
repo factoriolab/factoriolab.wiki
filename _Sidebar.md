@@ -4,3 +4,4 @@
 - [Flow](https://github.com/factoriolab/factorio-lab/wiki/Flow)
 - [Settings](https://github.com/factoriolab/factorio-lab/wiki/Settings)
 - [Other Features](https://github.com/factoriolab/factorio-lab/wiki/Other-Features)
+- [Optimizing the Solution](https://github.com/factoriolab/factorio-lab/wiki/Optimizing-the-Solution)
