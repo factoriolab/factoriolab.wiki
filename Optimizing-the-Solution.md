@@ -85,7 +85,7 @@ Dividing the item amounts by their recipe time, the full matrix looks like:
 | ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 9 | 15 | -15 |
 | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 11 | 0 | 10 |
 
-Now, the thing missing from this matrix is what we want to actually produce from our factory. To account for that, we can add a column to represent the final outputs. As an example, let's say that we want to produce ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (5 heavy oil/second) and ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (100 petroleum gas/second). In order to represent this idea in the matrix, we need to make these values negative, because we're indicating that we're taking that amount out of the system.
+Next, we need to account for what we want to actually produce from our factory. To handle this, we can add a column to represent the final outputs of our factory. As an example, let's say that we want to produce ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (5 heavy oil/second) and ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (100 petroleum gas/second). In order to represent this idea in the matrix, we need to make these values negative, because we're indicating that we're taking that amount out of the system.
 
 | | ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) | ![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Out |
 | -- | -- | -- | -- | -- | -- | -- |
@@ -121,9 +121,9 @@ We can represent this cost function as an additional row in our matrix. In order
 
 ## Dual Minimization Problem
 
-Now, the issue with this linear program is that we want to minimize the cost of our solution, while the Simplex algorithm is designed to maximize an objective. Fortunately, there is a simple way to convert a minimization problem into a maximization problem that can be solved using the Simplex algorithm. This is known as the "dual problem." To solve a minimization problem using the Simplex algorithm, you must convert the problem into its dual maximization problem, and then solve that problem instead. The maximization of the dual problem is the same as the minimization of the original solution, so we can then use this as our solution. 
+Now, the issue with this linear program is that we want to minimize the cost of our solution, while the Simplex algorithm is designed to maximize an objective. Fortunately, there is a simple way to convert a minimization problem into a maximization problem that can be solved using the Simplex algorithm. This is accomplished by converting the minimization problem into its "dual maximization problem." Once a minimization problem is converted into its dual maximization problem, it is feasible to solve the dual problem using the Simplex algorithm. The solution to the maximization of the dual problem is the same as the solution to the minimization of the original problem, so we can accept this as our solution. 
 
-The dual problem is simply a transpose of the original problem, swapping the rows and columns. This results in:
+The dual problem is simply a transpose of the original problem, or swapping the rows and columns. This results in:
 | | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | Cost |
 | -- | -- | -- | -- | -- | -- | -- |
 | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 1 | 0 | 0 | 0 | 0 | 10000 |
@@ -148,11 +148,11 @@ Now, we finally have a canonical matrix that can be solved using the Simplex alg
 
 ## Solving with Simplex
 
-The end goal of the Simplex algorithm is to arrive at a matrix where the objective function (in this case, the last row of the algorithm) contains no negative numbers. In our initial matrix, note that we have two columns with negative values, representing the two items we want to produce. In order to reach our solution, we simply need to apply 'pivot' operations until our objective row no longer has any negative values.
+The end goal of the Simplex algorithm is to arrive at a matrix where the objective function (in this case, the last row of the matrix) contains no negative numbers. In our initial matrix, note that our objective row has two columns with negative values, representing the two items we want to produce. In order to reach our solution, we simply need to apply 'pivot' operations until our objective row no longer has any negative values.
 
 **Pivot 1**
 
-A 'pivot' operation involves four steps.
+A Simplex pivot operation involves four steps.
 
 1. Choose a column to pivot. This must be a negative column, and is usually chosen as the largest negative number. In our matrix, this would be the ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (petroleum gas) column.
 1. Choose a row to pivot. Check each row where the chosen column has a value greater than zero, and calculate the ratio of the cost column in that row to the value of the chosen column in that row. The pivot row is the row with the lowest ratio. In our matrix, we can check each row:
@@ -229,3 +229,9 @@ The final row in the matrix now has no negative values, so this is recognized as
 Thus, our solution requires 105 5/39 ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png), 131 31/39 ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png), 5 10/39 ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) ![Refinery](https://wiki.factorio.com/images/thumb/Oil_refinery.png/32px-Oil_refinery.png) [Chemical plant](https://wiki.factorio.com/images/thumb/Chemical_plant.png/32px-Chemical_plant.png), 1 5/78 ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png), and 4 17/78 ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) ![Chemical plant](https://wiki.factorio.com/images/thumb/Chemical_plant.png/32px-Chemical_plant.png). 
 
 This solution can be compared to the result at https://factoriolab.github.io/list?p=heavy-oil*5_petroleum-gas*100&s=*0&v=1.
+
+## Conclusions
+
+The Simplex algorithm using dual maximization has proven to be a very effective method of solving factory calculations. However, simplex is not the only algorithm to solve a linear program. There are other methods such as [revised simplex](https://en.wikipedia.org/wiki/Revised_simplex_method), [criss-cross algorithm](https://en.wikipedia.org/wiki/Criss-cross_algorithm), [ellipsoid method](https://en.wikipedia.org/wiki/Ellipsoid_method), [Karmarkar's algorithm](https://en.wikipedia.org/wiki/Karmarkar%27s_algorithm), and the [interior-point method](https://en.wikipedia.org/wiki/Interior-point_method). As linear programs grow large, especially in modded Factorio, the simplex algorithm used by FactorioLab can take a very long time to find a solution, especially when mods introduce 'recycling' recipes that introduce large numbers of loops. With further research, it is possible that a better algorithm for solving factory linear programs could be developed. 
+
+In addition, it is planned to add better exposure of the cost function used in FactorioLab. In particular, it would be useful for users to be able to customize the cost function, especially to increase or decrease the cost of modded resources that may be especially easy or hard to find. In addition, it may be useful to expose the cost of a given solution, so that users can get some insight into why the calculator prefers one solution over another.
