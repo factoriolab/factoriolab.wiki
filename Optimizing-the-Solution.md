@@ -48,7 +48,7 @@ Crude oil production speed varies based on the resource on the map, but can be t
 ![Time](https://wiki.factorio.com/images/Time.png) (5 seconds) + ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) (100 crude oil) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (50 water) → ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (25 heavy oil) + ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (45 light oil) + ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (55 petroleum gas)
 
 ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) **Heavy oil cracking**  
-![Time](https://wiki.factorio.com/images/Time.png) (2 seconds) + ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (40 heavy oil) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (40 water) → ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (30 light oil)
+![Time](https://wiki.factorio.com/images/Time.png) (2 seconds) + ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (40 heavy oil) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (30 water) → ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (30 light oil)
 
 ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) **Light oil cracking**  
 ![Time](https://wiki.factorio.com/images/Time.png) (2 seconds) + ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (30 light oil) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (30 water) → ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (20 petroleum gas)
@@ -67,7 +67,7 @@ Dividing these recipes by their recipe time yields an equation based on rates, w
 ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) (20 crude oil/second) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (10 water/second) → ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (5 heavy oil/second) + ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (9 light oil/second) + ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (11 petroleum gas/second)
 
 ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) **Heavy oil cracking**  
-![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (20 heavy oil/second) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (20 water/second) → ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (15 light oil/second)  
+![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (20 heavy oil/second) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (15 water/second) → ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (15 light oil/second)  
 
 ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) **Light oil cracking**  
 ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (15 light oil/second) + ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (15 water/second) → ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (10 petroleum gas/second)
@@ -80,7 +80,7 @@ Dividing the item amounts by their recipe time, the full matrix looks like:
 | | ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) | ![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) |
 | -- | -- | -- | -- | -- | -- |
 | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 10 | 0 | -20 | 0 | 0 |
-| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1200 | -10 | -20 | -15 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1200 | -10 | -15 | -15 |
 | ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 5 | -20 | 0 |
 | ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 9 | 15 | -15 |
 | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 11 | 0 | 10 |
@@ -90,7 +90,7 @@ Now, the thing missing from this matrix is what we want to actually produce from
 | | ![Pumpjack](https://wiki.factorio.com/images/thumb/Pumpjack.png/32px-Pumpjack.png) | ![Offshore pump](https://wiki.factorio.com/images/thumb/Offshore_pump.png/32px-Offshore_pump.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Out |
 | -- | -- | -- | -- | -- | -- | -- |
 | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 10 | 0 | -20 | 0 | 0 | 0 |
-| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1200 | -10 | -20 | -15 | 0 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1200 | -10 | -15 | -15 | 0 |
 | ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 5 | -20 | 0 | -5 |
 | ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 9 | 15 | -15 | 0 |
 | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 11 | 0 | 10 | -100 |
@@ -113,7 +113,7 @@ We can represent this cost function as an additional row in our matrix. In order
 | | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Out |
 | -- | -- | -- | -- | -- | -- | -- |
 | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 1 | 0 | -20 | 0 | 0 | 0 |
-| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1 | -10 | -20 | -15 | 0 |
+| ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1 | -10 | -15 | -15 | 0 |
 | ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | 0 | 0 | 5 | -20 | 0 | -5 |
 | ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | 0 | 0 | 9 | 15 | -15 | 0 |
 | ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | 0 | 0 | 11 | 0 | 10 | -100 |
@@ -129,8 +129,8 @@ The dual problem is simply a transpose of the original problem, swapping the row
 | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 1 | 0 | 0 | 0 | 0 | 10000 |
 | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1 | 0 | 0 | 0 | 100 |
 | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | -20 | -10 | 5 | 9 | 11 | 1 |
-| ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | 0 | -20 | -20 | 15 | 0 | 1 |
-| ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | 0 | -15 | 0 | -10 | 10 | 1 |
+| ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | 0 | -15 | -20 | 15 | 0 | 1 |
+| ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | 0 | -15 | 0 | -15 | 10 | 1 |
 | Out | 0 | 0 | -5 | 0 | -100 | 0 | 
 
 In order to handle potential surplus values, linear programming generally adds 'surplus' or 'slack' variables to the program. For instance, for a factory to produce only ![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) (heavy oil), there is no solution that does not involve some surplus amount of ![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) (light oil) and ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (petroleum gas). These are represented by additional columns in the matrix where each column has a '1' value in the row matching its item.
@@ -140,8 +140,8 @@ In order to handle potential surplus values, linear programming generally adds '
 | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 10000 |
 | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 100 |
 | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | -20 | -10 | 5 | 9 | 11 | 0 | 0 | 1 | 0 | 0 | 1 |
-| ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | 0 | -20 | -20 | 15 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | 0 | -15 | 0 | -10 | 10 | 0 | 0 | 0 | 0 | 1 | 1 |
+| ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | 0 | -15 | -20 | 15 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
+| ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | 0 | -15 | 0 | -15 | 10 | 0 | 0 | 0 | 0 | 1 | 1 |
 | Out | 0 | 0 | -5 | 0 | -100 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Now, we finally have a canonical matrix that can be solved using the Simplex algorithm.
@@ -150,10 +150,12 @@ Now, we finally have a canonical matrix that can be solved using the Simplex alg
 
 The end goal of the Simplex algorithm is to arrive at a matrix where the objective function (in this case, the last row of the algorithm) contains no negative numbers. In our initial matrix, note that we have two columns with negative values, representing the two items we want to produce. In order to reach our solution, we simply need to apply 'pivot' operations until our objective row no longer has any negative values.
 
+**Pivot 1**
+
 A 'pivot' operation involves four steps.
 
 1. Choose a column to pivot. This must be a negative column, and is usually chosen as the largest negative number. In our matrix, this would be the ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) (petroleum gas) column.
-1. Choose a row to pivot. Check each row where the chosen column has a nonzero value, and calculate the ratio of the cost column in that row to the value of the chosen column in that row. The pivot row is the row with the lowest ratio. In our matrix, we can check each row:
+1. Choose a row to pivot. Check each row where the chosen column has a value greater than zero, and calculate the ratio of the cost column in that row to the value of the chosen column in that row. The pivot row is the row with the lowest ratio. In our matrix, we can check each row:
    1. ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png): ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) column is 0, ignore this row.
    1. ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png): ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) column is 0, ignore this row.
    1. ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png): ![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) column is 11, cost column is 1, so the ratio is 1/11.
@@ -163,14 +165,67 @@ A 'pivot' operation involves four steps.
 1. Divide the pivot row by the reciprocal of the pivot element. In our pivot row, this yields -20/11, -10/11, 5/11, 9/11, 1, 0, 0, 1/11, 0, 0, 1/11
 1. Add multiples of the pivot row to other rows to change the pivot column to 0. The final result is:
 
+| +![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | +![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | +![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | +![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | +![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Cost |
+| --  | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 10000 |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 100 |
 | -1 9/11 | -10/11 | 5/11 | 9/11 | 1 | 0 | 0 | 1/11 | 0 | 0 | 1/11 |
-| 0 | -20 | -20 | 15 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| 18 2/11 | -5 10/11 | -4 6/11 | -18 2/11 | 0 | 0 | 0 | -10/11 | 0 | 1 | 1/11 |
-| -181 9/11 | -90 10/11 | 40 5/11 | 81 9/11 | 0 | 0 | 0 | 9 1/11 | 0 | 0 | 9 1/11 |
+| 0 | -15 | -20 | -20 | 15 | 0 | 0 | 0 | 1 | 0 | 1 |
+| 18 2/11 | -5 10/11 | -4 6/11 | -23 2/11 | 0 | 0 | 0 | -10/11 | 0 | 1 | 1/11 |
+| -181 + 9/11 | -90 10/11 | 40 5/11 | 81 9/11 | 0 | 0 | 0 | 9 1/11 | 0 | 0 | 9 1/11 |
 
-Now, let's continue with the next pivot. 
-Column 1 (-181 9/11), Row 3 (Ratio -1/20)
+Now, let's continue with the next pivot.
+
+**Pivot 2**  
+Column 1 (-181 9/11), Row 5 (Ratio 1/200)
  
+| +![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | +![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | +![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | +![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | +![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Cost |
+| --  | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 0 | 13/40 | 1/4 | 1 + 11/40 | 0 | 1 | 0 | 1/20 | 0 | -11/200 | 9999 + 199/200 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 100 |
+| 0 | -1 1/2 | 0 | -1 1/2 | 1 | 0 | 0 | 0 | 0 | 1/10 | 1/10 |
+| 0 | -15 | -20 | 15 | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
+| 1 | -13/40 | -1/4 | -1 11/40 | 0 | 0 | 0 | -1/20 | 0 | 11/200 | 1/200 |
+| 0 | -150 | -5 | -150 | 0 | 0 | 0 | 0 | 0 | 10 | 10 |
+
+**Pivot 3**
+Column 2 (-150), Row 2 (Ratio 100)
+ 
+| +![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | +![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | +![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | +![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | +![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Cost |
+| --  | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 0 | 0 | 1/4 | 1 + 11/40 | 0 | 1 | -13/40 | 1/20 | 0 | -11/200 | 9967 + 99/200 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 100 |
+| 0 | 0 | 0 | -1 1/2 | 1 | 0 | 1 1/2 | 0 | 0 | 1/10 | 150 + 1/10 |
+| 0 | 0 | -20 | 15 | 0 | 0 | 15 | 0 | 1 | 0 | 1501 |
+| 1 | 0 | -1/4 | -1 11/40 | 0 | 0 | 13/40 | -1/20 | 0 | 11/200 | 32 + 101/200 |
+| 0 | 0 | -5 | -150 | 0 | 0 | 150 | 0 | 0 | 10 | 15010 |
+
+**Pivot 4**
+Column 4 (-150), Row 4 (Ratio 133 2/5)
+
+| +![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | +![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | +![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | +![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | +![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Cost |
+| --  | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 0 | 0 | 1 19/20 | 0 | 0 | 1 | -1 3/5 | 1/20 | -17/200 | -11/200 | 9839 91/100 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 100 |
+| 0 | 0 | -2 | 0 | 1 | 0 | 3 | 0 | 1/10 | 1/10 | 300 + 1/5 |
+| 0 | 0 | -1 1/3 | 1 | 0 | 0 | 1 | 0 | 1/15 | 0 | 100 1/15 |
+| 1 | 0 | -1 19/20 | 0 | 0 | 0 | 1 3/5 | -1/20 | 17/200 | 11/200 | 160 9/100 |
+| 0 | 0 | -205 | 0 | 0 | 0 | 300 | 0 | 10 | 10 | 30020 |
+
+**Pivot 5**
+Column 3 (-205), Row 1 (Ratio 5046 7/65)
+
+| +![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | +![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | +![Heavy oil](https://wiki.factorio.com/images/thumb/Heavy_oil.png/32px-Heavy_oil.png) | +![Light oil](https://wiki.factorio.com/images/thumb/Light_oil.png/32px-Light_oil.png) | +![Petroleum gas](https://wiki.factorio.com/images/thumb/Petroleum_gas.png/32px-Petroleum_gas.png) | ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) | ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) | ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) | ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) | ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) | Cost |
+| --  | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 0 | 0 | 1 | 0 | 0 | 20/39 | -32/39 | 1/39 | -17/390 | -11/390 | 5046 7/65 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 100 |
+| 0 | 0 | 0 | 0 | 1 | 1 1/39 | 1 14/39 | 2/39 | 1/78 | 17/390 | 10392 27/65 |
+| 0 | 0 | 0 | 1 | 0 | 80/117 | -11/117 | 4/117 | 1/117 | -22/585 | 6828 41/195 |
+| 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 10000 |
+| 0 | 0 | 0 | 0 | 0 | 105 5/39 | 131 31/39 | 5 10/39 | 1 5/78 | 4 17/78 | 1064472 1/13 |
+
+The final row in the matrix now has no negative values, so this is recognized as the solution. The solution can be extracted from the last row, where the first five rows represent surplus values (in this case, all zero), the next two values represent the input ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png) (crude oil) and ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png) (water), the next three values represent the number of factories running ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) (advanced oil processing), ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png) (heavy oil cracking), and ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) (light oil cracking), and the last value represents the 'cost' of this solution.
+
+Thus, our solution requires 105 5/39 ![Crude oil](https://wiki.factorio.com/images/thumb/Crude_oil.png/32px-Crude_oil.png), 131 31/39 ![Water](https://wiki.factorio.com/images/thumb/Water.png/32px-Water.png), 5 10/39 ![Advanced oil processing](https://wiki.factorio.com/images/thumb/Advanced_oil_processing.png/32px-Advanced_oil_processing.png) ![Refinery](https://wiki.factorio.com/images/thumb/Oil_refinery.png/32px-Oil_refinery.png) [Chemical plant](https://wiki.factorio.com/images/thumb/Chemical_plant.png/32px-Chemical_plant.png), 1 5/78 ![Heavy oil cracking](https://wiki.factorio.com/images/thumb/Heavy_oil_cracking.png/32px-Heavy_oil_cracking.png), and 4 17/78 ![Light oil cracking](https://wiki.factorio.com/images/thumb/Light_oil_cracking.png/32px-Light_oil_cracking.png) ![Chemical plant](https://wiki.factorio.com/images/thumb/Chemical_plant.png/32px-Chemical_plant.png). 
+
+This solution can be compared to the result at https://factoriolab.github.io/list?p=heavy-oil*5_petroleum-gas*100&s=*0&v=1.
