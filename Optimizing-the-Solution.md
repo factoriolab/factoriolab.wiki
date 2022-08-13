@@ -1,1 +1,1 @@
-[This article was edited and published as ALT-F4 #47](https://alt-f4.blog/ALTF4-47/)!
+[This article was edited and published as ALT-F4 #47!](https://alt-f4.blog/ALTF4-47/)
