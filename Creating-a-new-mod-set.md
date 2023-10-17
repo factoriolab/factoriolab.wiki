@@ -1,5 +1,3 @@
-# Prerequisites
-
 1. Clone the repository, e.g. `git clone https://github.com/factoriolab/factoriolab.git`
 1. Install [NodeJS](https://nodejs.org/en/)
 1. Install dependencies, using `npm ci`
