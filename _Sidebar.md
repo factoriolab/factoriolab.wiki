@@ -1,4 +1,4 @@
 - [Home](https://github.com/factoriolab/factorio-lab/wiki)
-- [Creating a new mod set](https://github.com/factoriolab/factoriolab/wiki/Creating-a-new-mod-set)
+- [Creating a new Factorio mod set](https://github.com/factoriolab/factoriolab/wiki/Creating-a-new-mod-set)
 - [Translating FactorioLab](https://github.com/factoriolab/factoriolab/wiki/Translating-FactorioLab)
 - [Optimizing the Solution](https://github.com/factoriolab/factorio-lab/wiki/Optimizing-the-Solution)
