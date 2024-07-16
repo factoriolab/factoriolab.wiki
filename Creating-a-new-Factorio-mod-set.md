@@ -16,5 +16,4 @@
 1. Run `npm run factorio-build abc`, replacing `abc` with your new mod id, to build the data files in `src\data`.
 
 ## Using the data
-1. If you intend to open a PR, increment the version number in `package.json`
-1. If you intend to use the set locally, run `npm run start` and open a browser at `http://localhost:4200`
+To use the set locally, run `npm run start` and open a browser at `http://localhost:4200`
